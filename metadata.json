@@ -1,0 +1,6 @@
+{
+  "name": "Ethel Luxury Hair Studio",
+  "description": "Luxury 100% human hair wigs crafted to elevate your confidence — Deep Wave, Bone Straight, Pixie Curls, Body Wave, and Bouncing Curls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
